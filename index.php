@@ -1,5 +1,4 @@
 <?php include 'header.php';?>
-<?php include 'main_popupnew.php';?>
 
 <style>
 /* for img wit center text */

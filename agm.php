@@ -25,6 +25,7 @@ $AGM = array(
         array(	"thumb"=>"images/agm/Nylex_Administrative Guides_2025.png",
             "file"=>"docs/agm/Nylex_Administrative Guides_2025.pdf",
             "title"=>"Administrative Guide"),
+
 	),
     "2024" =>array(
         

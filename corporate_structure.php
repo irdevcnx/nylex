@@ -12,8 +12,15 @@
 			<div>
 				<img src="images/head_aboutUs.png" width="100%">
 			</div>
-		
-<div id="content" >
+			<!-- 		BOARD OF DIRECTORS START HERE  -->
+	<div class="container" style="min-height:500px;">
+		<div class="row" style="max-width: 800px; margin: auto;">
+			<h2>This webpage is temporarily under maintenance.</h2>
+		</div>
+	</div>
+
+
+<div id="content"style="display:none;" >
 		
 		<p class="sitemap">ABOUT US <img alt="arrow_icon" src="images/icon/arrow1.png" style="padding: 7px;">
 		 </a><font style="color:#F8931F;">CORPORATE STRUCTURE</font> </p>

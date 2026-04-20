@@ -25,6 +25,9 @@ $QR1 = array(
         array("thumb"=>"images/agm/Nylex-EGM-Administrative-Guide-for-Shareholders-2025.png",
             "file"=>"docs/agm/Nylex-EGM-Administrative-Guide-for-Shareholders-2025.pdf",
             "title"=>"Administrative Guide 2025"),
+		array(	"thumb"=>"images/agm/2025-Minutes-of-EGM.png",
+            "file"=>"docs/agm/2025-Minutes-of-EGM.pdf",
+            "title"=>"Minutes of EGM"),
         
 //         array("thumb"=>"images/agm/Nylex-EGM-minutes-2021.png",
 //             "file"=>"docs/agm/Nylex-EGM-minutes-2021.pdf",

@@ -211,9 +211,14 @@
 
 
 	<!-- 		BOARD OF DIRECTORS START HERE  -->
+	<div class="container" style="min-height:500px;">
+		<div class="row" style="max-width: 800px; margin: auto;">
+			<h2>This webpage is temporarily under maintenance.</h2>
+		</div>
+	</div>
 
 
-	<div class="container">
+	<div class="container" style="display:none;">
 		<div class="row" style="max-width: 800px; margin: auto;">
 
 
