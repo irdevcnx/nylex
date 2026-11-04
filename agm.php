@@ -3,12 +3,30 @@
 
 include 'header.php';
 
-$currentYear=2025;
+$currentYear=2026;
 ?>
 
 
 <?php 
 $AGM = array(
+	"2026" => array(
+        array(	"thumb"=>"images/agm/ar2026_nylex.png",
+            "file"=>"docs/agm/Nylex_AnnualReport_2026.pdf",
+            "title"=>"Annual Report"),
+
+        array(	"thumb"=>"images/agm/Nylex_Notice of AGM_2026.png",
+            "file"=>"docs/agm/Nylex_Notice of AGM_2026.pdf",
+            "title"=>"Notice of AGM"),
+		
+        array(	"thumb"=>"images/agm/Nylex_Proxy Form_2026.png",
+            "file"=>"docs/agm/Nylex_Proxy Form_2026.pdf",
+            "title"=>"Proxy Form"),
+
+        array(	"thumb"=>"images/agm/Nylex_Administrative Guide_2026.png",
+            "file"=>"docs/agm/Nylex_Administrative Guide_2026.pdf",
+            "title"=>"Administrative Guide"),
+
+	),
 	"2025" => array(
         array(	"thumb"=>"images/agm/Nylex_AnnualReport_2025.png",
             "file"=>"docs/agm/Nylex_AnnualReport_2025.pdf",

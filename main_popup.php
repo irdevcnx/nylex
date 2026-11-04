@@ -1,20 +1,16 @@
 
 <style>
-
-
-/* The Modal (background) */
+/* The Modal Background */
 .modal {
-   
-    position: fixed; /* Stay in place */
-    z-index: 100; /* Sit on top */
-    padding-top: 100px; /* Location of the box */
+    position: fixed;
+    z-index: 100;
+    padding-top: 50px;
     left: 0;
     top: 0;
-    width: 100%; /* Full width */
-    height: 100%; /* Full height */
-    overflow: auto; /* Enable scroll if needed */
-    background-color: rgb(0,0,0); /* Fallback color */
-    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
 }
 
 /* Modal Content */
@@ -24,18 +20,11 @@
     margin: auto;
     padding: 0;
     border: 1px solid #888;
-    width: 80%;
-    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
-    -webkit-animation-name: animatetop;
-    -webkit-animation-duration: 0.4s;
+    width: 52%;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),
+                0 6px 20px 0 rgba(0,0,0,0.19);
     animation-name: animatetop;
-    animation-duration: 0.4s
-}
-
-/* Add Animation */
-@-webkit-keyframes animatetop {
-    from {top:-300px; opacity:0} 
-    to {top:0; opacity:1}
+    animation-duration: 0.4s;
 }
 
 @keyframes animatetop {
@@ -43,134 +32,264 @@
     to {top:0; opacity:1}
 }
 
-/* The Close Button */
+/* Close Button */
 .close {
-    color: #333;
+    color: white;
     float: right;
     font-size: 28px;
     font-weight: bold;
+    opacity: 1;
+    cursor: pointer !important;
+    background: transparent;
+    border: none;
 }
 
 .close:hover,
 .close:focus {
-    color: #000;
+    color: #fff;
     text-decoration: none;
-    cursor: pointer;
 }
 
-.modal-header .close {
-    margin-top: -13px;
-    color: white;
-}
-
-
+/* Orange Header */
 .modal-header {
-    padding: 22px 16px;
+    padding: 15px 20px;
+    background-color: #F7931E;
     color: white;
-}
-.modal-body {padding: 22px 16px;text-align: justify;line-height: 1.5;}
-
-.modal-footer {
-    padding: 10px 16px;
-    color: white;
-}
-.slideshow {
-	
- z-index: -999999;
+    cursor: default !important;
+    user-select: none !important;
+    text-align: center;
 }
 
-.modal-backdrop {
-    position: relative !important;
+/* Header Text */
+.modal-header h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold !important;
+    text-align: center !important;
+    cursor: default !important;
+    user-select: none !important;
+    pointer-events: none !important;
 }
 
-@media (min-width: 768px){
-.modal-content {
-    width: 80%;
+/* Modal Body */
+.modal-body {
+    padding: 25px 20px;
+    text-align: justify !important;
+    line-height: 1.6;
+    color: #333;
 }
+
+/* Disable clicking on all body text */
+.modal-body h3,
+.modal-body p,
+.modal-body ul,
+.modal-body li,
+.modal-body sup {
+    pointer-events: none !important;
+    cursor: default !important;
+    user-select: text;
+}
+
+/* Disable all links except click here */
+.modal-body a:not(.click-here-link) {
+    pointer-events: none !important;
+    cursor: default !important;
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+/* Superscript */
+.modal-body sup {
+    font-size: 65% !important;
+}
+
+/* Paragraph */
+.modal-body p {
+    text-align: justify !important;
+    text-justify: inter-word;
+    line-height: 1.6;
+}
+
+/* AGM Heading */
+.modal-body h3 {
+    color: #F7931E;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* List */
+.modal-body ul {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+.modal-body li {
+    margin-bottom: 8px;
+}
+
+/* Click Here Link - Only clickable link */
+.modal-body a.click-here-link {
+    color: #F7931E !important;
+    text-decoration: underline !important;
+    font-weight: bold;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    position: relative;
+    z-index: 2;
+}
+
+.modal-body a.click-here-link:hover {
+    color: #d27514 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 90%;
+    }
 }
 </style>
-</head>
-<body>
-
-<!-- Trigger/Open The Modal -->
 
 
 <!-- The Modal -->
 <div id="myModal" class="modal">
 
-  <div class="">
-    
-      <!-- Modal content-->
-      <div class="modal-content">
-        <div class="modal-header" style="background-color: #F7931E;color: white;text-align: center;">
-         <!-- <button type="button" class="close" data-toggle="modal" data-target="#GSCCModal">&times;</button> -->
-           <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;  </button>
-        </div>
-        <div class="modal-body">
-          <img alt="merry" src="images/bannernew.jpg" width="100%">
-        </div>
-      </div>
-      
-    </div>
-
-</div>
-
-<style>
-.banner{padding-top:0;width:100%;}
-.banner .modal-content{width:80%;}
-.banner .modal-dialog{width:100%;}
-.banner .modal-header {
-    padding: 5px;
-    color: #000 !important;
-    margin-top:0;
-    border: 0;
-}
-.banner .modal-header .close{ 
-	color: #000 !important;
-    margin:0;}
-</style>
-
-
-<div id="GSCCModal" class="modal fade banner" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
- <div class="modal-dialog">
     <div class="modal-content">
-      <div class="modal-header">
-        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;  </button>
-      </div>
-      <div class="modal-body">
-        <img alt="merry" src="images/bannernew1.jpg" width="100%">  
-      </div>
+
+        <!-- Header -->
+        <div class="modal-header">
+
+            <button type="button"
+                    class="close"
+                    aria-hidden="true">
+                &times;
+            </button>
+
+            <h4>Nylex (Malaysia) Berhad</h4>
+
+        </div>
+
+        <!-- Body -->
+        <div class="modal-body">
+
+            <h3>THE 56<sup>TH</sup> ANNUAL GENERAL MEETING</h3>
+
+            <p>
+                The Company’s 56<sup>th</sup> Annual General Meeting (“AGM”) will be conducted fully through live streaming from the Broadcast Venue at No 2A, Jalan 13/2, Seksyen 13, 46200 Petaling Jaya, Selangor Darul Ehsan, Malaysia on Wednesday, 25 November 2026 at 10:00 a.m..
+            </p>
+
+            <p style="margin-top: 15px;">
+                Please
+                <a href="agm.php"
+                   target="_blank"
+                   class="click-here-link">
+                    click here
+                </a>
+                to download the following documents in relation to the AGM:
+            </p>
+
+            <ul>
+                <li>Annual Report 2026</li>
+                <li>Notice of AGM and Proxy Form</li>
+                <li>Administrative Guide for Shareholders</li>
+            </ul>
+
+        </div>
+
     </div>
-  </div>
 </div>
+
 
 <script>
-// Get the modal
-var modal = document.getElementById('myModal');
+document.addEventListener("DOMContentLoaded", function() {
 
-// Get the button that opens the modal
-var btn = document.getElementById("myBtn");
+    var modal = document.getElementById('myModal');
+    var closeBtn = document.querySelector('.modal-header .close');
 
-// Get the <span> element that closes the modal
-var span = document.getElementsByClassName("close")[0];
-
-
-
-// When the user clicks on <span> (x), close the modal
-span.onclick = function() {
-    modal.style.display = "none";
-}
-
-// When the user clicks anywhere outside of the modal, close it
-window.onclick = function(event) {
-    if (event.target == modal) {
-        modal.style.display = "none";
+    /* Show modal */
+    if (modal) {
+        modal.style.display = "block";
     }
-}
 
-$(document).ready(function(){
-	document.getElementById('myModal').style.display = "block";
-	
+    /*
+     * BLOCK ALL CLICKS ON ORANGE HEADER
+     * EXCEPT CLOSE BUTTON
+     */
+    document.addEventListener('click', function(event) {
+
+        var header = event.target.closest('.modal-header');
+
+        if (header) {
+
+            if (event.target.closest('.close')) {
+                return;
+            }
+
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+
+            return;
+        }
+
+    }, true);
+
+
+    /*
+     * BLOCK ALL CLICKS INSIDE MODAL BODY
+     * EXCEPT CLICK HERE LINK
+     */
+    document.addEventListener('click', function(event) {
+
+        var body = event.target.closest('.modal-body');
+
+        if (!body) {
+            return;
+        }
+
+        if (event.target.closest('a.click-here-link')) {
+            return;
+        }
+
+        event.preventDefault();
+        event.stopPropagation();
+        event.stopImmediatePropagation();
+
+    }, true);
+
+
+    /*
+     * CLOSE BUTTON
+     */
+    if (closeBtn) {
+
+        closeBtn.addEventListener('click', function(event) {
+
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+
+            if (modal) {
+                modal.style.display = "none";
+            }
+
+        }, true);
+    }
+
+
+    /*
+     * CLOSE MODAL WHEN CLICKING OUTSIDE
+     */
+    window.addEventListener('click', function(event) {
+
+        if (event.target === modal) {
+            modal.style.display = "none";
+        }
+
+    });
+
 });
 </script>
-
