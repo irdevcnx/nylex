@@ -324,4 +324,4 @@ width:100%;
 <!-- Highlight div section end -->
 
 <?php include 'footer.php';?>
-<?php include 'main_popup.php';?>
+<?php // include 'main_popup.php';?>
